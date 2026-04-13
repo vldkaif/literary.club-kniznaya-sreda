@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вступить в клуб — Литературный клуб "Книжная среда"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Книжная среда</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="reviews.html">Рецензии</a></li>
+                <li><a href="events.html">Встречи</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="join.html" class="active">Вступить</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Сменить тему">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Стать частью клуба</h1>
+                <p>Заполните анкету, и мы свяжемся с вами</p>
+            </div>
+        </section>
+
+        <section class="join-section">
+            <div class="container">
+                <div class="join-wrapper">
+                    <div class="join-info">
+                        <h2>Почему стоит вступить?</h2>
+                        <ul class="benefits-list">
+                            <li>✨ Общение с единомышленниками</li>
+                            <li>📚 Доступ к закрытой библиотеке</li>
+                            <li>🎤 Встречи с известными писателями</li>
+                            <li>🏆 Участие в литературных конкурсах</li>
+                            <li>🎁 Скидки в книжные магазины</li>
+                        </ul>
+                        <div class="member-count">
+                            <span class="count-number">127</span>
+                            <span class="count-text">активных участников</span>
+                        </div>
+                    </div>
+
+                    <div class="join-form-container">
+                        <form id="joinForm" class="join-form">
+                            <div class="form-group">
+                                <label for="name">ФИО *</label>
+                                <input type="text" id="name" name="name" required placeholder="Иванов Иван Иванович">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="ivan@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="age">Возраст</label>
+                                <input type="number" id="age" name="age" placeholder="16">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="favorite-book">Любимая книга *</label>
+                                <input type="text" id="favorite-book" name="favorite-book" required placeholder="Например, Мастер и Маргарита">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reason">Почему хотите вступить в клуб? *</label>
+                                <textarea id="reason" name="reason" rows="4" required placeholder="Расскажите о себе и о том, что вас привлекает в литературе..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" required> Я согласен с <a href="#" onclick="alert('Правила клуба: быть вежливым, уважать чужое мнение, активно участвовать в жизни клуба.')">правилами клуба</a> *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">Отправить заявку</button>
+                            <p class="form-note">* — обязательные поля</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Литературный клуб "Книжная среда"</h3>
+                    <p>Объединяем любящих чтение с 2026 года</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 club.lit.sreda@mail.ru</p>
+                    <p>📞 +7 (996) 223-79-29</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Литературный клуб "Книжная среда". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

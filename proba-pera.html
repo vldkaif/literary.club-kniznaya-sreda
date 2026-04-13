@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проба пера — Литературный клуб "Книжная среда" </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Книжная среда </span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="reviews.html">Рецензии</a></li>
+                <li><a href="proba-pera.html" class="active">Проба пера</a></li>
+                <li><a href="events.html">Встречи</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="join.html">Вступить</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Сменить тему">🌙</button>
+            <div class="guest-badge" id="guestBadge" style="display: none;">
+                <span>👤 Гость</span>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>✍️ Проба пера</h1>
+                <p>Твоё творческое пространство — стихи, рассказы, эссе и заметки</p>
+            </div>
+        </section>
+
+        <section class="proba-section">
+            <div class="container">
+                <!-- Форма добавления произведения -->
+                <div class="submit-work">
+                    <h2>Опубликовать своё произведение</h2>
+                    <p>Поделись тем, что написал. Стихи, рассказы, эссе — любой жанр приветствуется!</p>
+                    
+                    <form id="workForm" class="work-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="workTitle">Название *</label>
+                                <input type="text" id="workTitle" required placeholder="Например: Осенний вальс">
+                            </div>
+                            <div class="form-group">
+                                <label for="workGenre">Жанр *</label>
+                                <select id="workGenre" required>
+                                    <option value="">Выберите жанр</option>
+                                    <option value="Стихотворение">📝 Стихотворение</option>
+                                    <option value="Рассказ">📖 Рассказ</option>
+                                    <option value="Эссе">✍️ Эссе</option>
+                                    <option value="Миниатюра">✨ Миниатюра</option>
+                                    <option value="Поэма">🎭 Поэма</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="workAuthor">Автор (псевдоним) *</label>
+                            <input type="text" id="workAuthor" required placeholder="Как вас подписать?">
+                        </div>
+                        <div class="form-group">
+                            <label for="workContent">Текст произведения *</label>
+                            <textarea id="workContent" rows="10" required placeholder="Введите текст вашего стихотворения, рассказа или эссе..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="workComment">Комментарий от автора (необязательно)</label>
+                            <textarea id="workComment" rows="3" placeholder="Расскажите немного о том, как создавалось это произведение..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">📤 Опубликовать</button>
+                    </form>
+                </div>
+
+                <!-- Лента произведений -->
+                <div class="works-feed">
+                    <div class="feed-header">
+                        <h2>Творения участников</h2>
+                        <div class="feed-filters">
+                            <button class="filter-genre-btn active" data-filter="all">Все</button>
+                            <button class="filter-genre-btn" data-filter="Стихотворение">Стихи</button>
+                            <button class="filter-genre-btn" data-filter="Рассказ">Рассказы</button>
+                            <button class="filter-genre-btn" data-filter="Эссе">Эссе</button>
+                            <button class="filter-genre-btn" data-filter="Миниатюра">Миниатюры</button>
+                        </div>
+                    </div>
+                    
+                    <div id="worksList" class="works-list">
+                        <!-- Примеры произведений (будут загружены через JS) -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Литературный клуб "Книжная среда"</h3>
+                    <p>Объединяем любящих чтение с 2026 года</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 club@slovo.ru</p>
+                    <p>📞 +7 (999) 123-45-67</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Литературный клуб "Книжная среда" . Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

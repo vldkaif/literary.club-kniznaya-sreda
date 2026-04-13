@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Литературный клуб "Книжная среда"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Книжная среда</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="reviews.html">Рецензии</a></li>
+                <li><a href="events.html">Встречи</a></li>
+                <li><a href="gallery.html" class="active">Галерея</a></li>
+                <li><a href="join.html">Вступить</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Сменить тему">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Фотогалерея</h1>
+                <p>Моменты наших встреч и литературных вечеров</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-filters">
+                    <button class="filter-btn active" data-filter="all">Все фото</button>
+                    <button class="filter-btn" data-filter="meetings">Встречи</button>
+                    <button class="filter-btn" data-filter="readings">Чтения</button>
+                    <button class="filter-btn" data-filter="guests">Гости</button>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="meetings">
+                        <img src="https://via.placeholder.com/400x300/2c3e50/ffffff?text=Встреча+клуба" alt="Встреча клуба">
+                        <div class="gallery-overlay">
+                            <h4>Обсуждение "Преступления и наказания"</h4>
+                            <p>12 февраля 2026</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="readings">
+                        <img src="https://via.placeholder.com/400x300/2980b9/ffffff?text=Поэтический+вечер" alt="Поэтический вечер">
+                        <div class="gallery-overlay">
+                            <h4>Вечер поэзии Серебряного века</h4>
+                            <p>25 января 2026</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="guests">
+                        <img src="https://via.placeholder.com/400x300/8e44ad/ffffff?text=Встреча+с+писателем" alt="Встреча с писателем">
+                        <div class="gallery-overlay">
+                            <h4>Гость клуба — писатель Дмитрий Глуховский</h4>
+                            <p>10 декабря 2025</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="meetings">
+                        <img src="https://via.placeholder.com/400x300/16a085/ffffff?text=Книжный+клуб" alt="Книжный клуб">
+                        <div class="gallery-overlay">
+                            <h4>Обсуждение "1984"</h4>
+                            <p>5 ноября 2025</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="readings">
+                        <img src="https://via.placeholder.com/400x300/e67e22/ffffff?text=Чтения+вслух" alt="Чтения вслух">
+                        <div class="gallery-overlay">
+                            <h4>Литературные чтения в библиотеке</h4>
+                            <p>20 октября 2025</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="guests">
+                        <img src="https://via.placeholder.com/400x300/c0392b/ffffff?text=Мастер-класс" alt="Мастер-класс">
+                        <div class="gallery-overlay">
+                            <h4>Мастер-класс по сторителлингу</h4>
+                            <p>15 сентября 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Модальное окно для просмотра фото -->
+        <div class="modal" id="imageModal">
+            <span class="modal-close">&times;</span>
+            <img class="modal-content" id="modalImage">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Литературный клуб "Книжная среда"</h3>
+                    <p>Объединяем любящих чтение с 2026 года</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 club.lit.sreda@mail.ru</p>
+                    <p>📞 +7 (996) 223-79-29</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Литературный клуб "Книжная среда". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

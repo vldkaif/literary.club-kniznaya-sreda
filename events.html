@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Встречи — Литературный клуб "Литературная среда"</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Литературная среда</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="reviews.html">Рецензии</a></li>
+                <li><a href="events.html" class="active">Встречи</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="join.html">Вступить</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Сменить тему">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Наши встречи</h1>
+                <p>Присоединяйтесь к обсуждениям и литературным событиям</p>
+            </div>
+        </section>
+
+        <section class="events-section">
+            <div class="container">
+                <div class="events-list">
+                    <div class="event-item upcoming">
+                        <div class="event-date-box">
+                            <span class="event-day">15</span>
+                            <span class="event-month">апр</span>
+                        </div>
+                        <div class="event-details">
+                            <h3>Страницы, вдохновлённые Пушкиным</h3>
+                            <p class="event-meta">🕖 19:00 — 21:30 | 📍 Модельная библиотека</p>
+                            <p class="event-description"> Чтение произведений А.Пушкина, обсуждение его творчества и тёплая литературная встреча для всех любителей классики.</p>
+                            <div class="event-tags"> 
+                            </div>
+                            <button class="btn-register" onclick="alert('Регистрация на мероприятие. Для полной реализации можно добавить форму с именем и email.')">Зарегистрироваться →</button>
+                        </div>
+                        <div class="event-status">
+                            <span class="status-badge upcoming">Скоро</span>
+                        </div>
+                    </div>
+
+                    <div class="event-item">
+                        <div class="event-date-box">
+                            <span class="event-day">22</span>
+                            <span class="event-month">апр</span>
+                        </div>
+                        <div class="event-details">
+                            <h3>В мире русских сказок</h3>
+                            <p class="event-meta">🕖 18:00 — 21:00 | 📍 Онлайн (Max)</p>
+                            <p class="event-description">Путишествие в волшебный мир народных преданий, где оживают любимые герои, звучат старинные истории и раскрывается мудрость русской сказки.</p>
+                            <div class="event-tags">
+                            </div>
+                            <button class="btn-register" onclick="alert('Регистрация на мероприятие.')">Зарегистрироваться →</button>
+                        </div>
+                        <div class="event-status">
+                            <span class="status-badge upcoming">Скоро</span>
+                        </div>
+                    </div>
+
+                    <div class="event-item">
+                        <div class="event-date-box">
+                            <span class="event-day">5</span>
+                            <span class="event-month">май</span>
+                        </div>
+                        <div class="event-details">
+                            <h3>Философия обломовщины</h3>
+                            <p class="event-meta">🕖 19:00 — 22:00 | 📍 Модельная библиотека</p>
+                            <p class="event-description">Встреча по социально-психологическому роману И.Гончарова " Обломов" о бездействии, мечтательности и внутреннем конфликте человека.</p>
+                            <div class="event-tags"
+                            </div>
+                        </div>
+                        <div class="event-status">
+                            <span class="status-badge upcoming">Скоро</span>
+                        </div>
+                    </div>
+</div>
+<footer>       
+<div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Литературный клуб "Книжная среда"</h3>
+                    <p>Объединяем любящих чтение с 2026 года</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 club.lit.sreda@mail.ru</p>
+                    <p>📞 +7 (996) 223-79-29</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Литературный клуб "Литературная среда". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

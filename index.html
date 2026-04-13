@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Литературный клуб "Книжная среда" | Главная</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📖</span>
+                <span class="logo-text">Книжная среда</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="reviews.html">Рецензии</a></li>
+                <li><a href="events.html">Встречи</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="join.html">Вступить</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Сменить тему">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Литературный клуб <span class="accent">"Книжная среда" </span></h1>
+                <p class="hero-subtitle">Место, где оживают книги и рождаются идеи</p>
+                <div class="hero-buttons">
+                    <a href="join.html" class="btn btn-primary">Присоединиться</a>
+                    <a href="events.html" class="btn btn-secondary">Ближайшая встреча</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="quote-section">
+            <div class="container">
+                <div class="quote-card">
+                    <p class="quote-text" id="daily-quote">Загрузка цитаты...</p>
+                    <p class="quote-author" id="quote-author"></p>
+                </div>
+            </div>
+        </section>
+<!-- Гостевая панель -->
+<section class="guest-panel">
+    <div class="container">
+        <div class="guest-card" id="guestCard">
+            <div class="guest-info">
+                <span class="guest-icon">👋</span>
+                <div>
+                    <h3>Гостевой режим</h3>
+                    <p>Войдите как гость, чтобы оценивать произведения и оставлять комментарии</p>
+                </div>
+            </div>
+            <button id="guestLoginBtn" class="btn btn-primary">Войти как гость 🎭</button>
+            <button id="guestLogoutBtn" class="btn btn-secondary" style="display: none;">Выйти</button>
+        </div>
+    </div>
+</section>
+        <section class="features">
+            <div class="container">
+                <h2 class="section-title">Что вас ждёт?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3>Горячие дискуссии</h3>
+                        <p>Обсуждаем классику и современную литературу в дружеской атмосфере</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">✍️</div>
+                        <h3>Авторские встречи</h3>
+                        <p>Встречаемся с писателями, поэтами и литературными критиками</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎭</div>
+                        <h3>Литературные вечера</h3>
+                        <p>Чтения вслух, театральные постановки и музыкальные вечера</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="next-event">
+            <div class="container">
+                <div class="event-banner">
+                    <div class="event-info">
+                        <span class="event-badge">Ближайшее событие</span>
+                        <h2>Вечер поэзии Серебряного века</h2>
+                        <p class="event-datetime">📅 15 апреля 2026 | 🕖 19:00 | 📍 Модельная библиотека</p>
+                        <p class="event-desc">Погружение в мир Блока, Ахматовой и Цветаевой. Читаем стихи, обсуждаем символизм и акмеизм.</p>
+                        <a href="events.html" class="btn btn-outline">Подробнее →</a>
+                    </div>
+                    <div class="event-countdown">
+                        <h4>До встречи:</h4>
+                        <div class="countdown" id="countdown">
+                            <div class="countdown-item"><span id="days">0</span><span>дней</span></div>
+                            <div class="countdown-item"><span id="hours">0</span><span>часов</span></div>
+                            <div class="countdown-item"><span id="minutes">0</span><span>минут</span></div>
+                            <div class="countdown-item"><span id="seconds">0</span><span>секунд</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-books">
+            <div class="container">
+                <h2 class="section-title">Сейчас читаем и обсуждаем</h2>
+                <div class="books-slider" id="books-slider">
+                    <div class="book-card">
+                        <div class="book-cover-wrapper">
+                            <img src="https://via.placeholder.com/200x300/2c3e50/ffffff?text=Преступление+и+наказание" alt="Преступление и наказание" class="book-cover">
+                        </div>
+                        <h3>Преступление и наказание</h3>
+                        <p class="book-author">Ф.М. Достоевский</p>
+                        <div class="book-rating">★★★★★</div>
+                        <p class="book-preview">Раскольников, теория и муки совести — обсуждаем главный роман русской литературы.</p>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover-wrapper">
+                            <img src="https://via.placeholder.com/200x300/2c3e50/ffffff?text=Мастер+и+Маргарита" alt="Мастер и Маргарита" class="book-cover">
+                        </div>
+                        <h3>Мастер и Маргарита</h3>
+                        <p class="book-author">М.А. Булгаков</p>
+                        <div class="book-rating">★★★★★</div>
+                        <p class="book-preview">Мистика, любовь и сатира в одном из самых загадочных романов XX века.</p>
+                    </div>
+                    <div class="book-card">
+                        <div class="book-cover-wrapper">
+                            <img src="https://via.placeholder.com/200x300/2c3e50/ffffff?text=1984" alt="1984" class="book-cover">
+                        </div>
+                        <h3>1984</h3>
+                        <p class="book-author">Джордж Оруэлл</p>
+                        <div class="book-rating">★★★★☆</div>
+                        <p class="book-preview">Антиутопия, которая остается пугающе актуальной и сегодня.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Литературный клуб "Книжная среда" </h3>
+                    <p>Объединяем любящих чтение с 2026 года</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>📧 club@slovo.ru</p>
+                    <p>📞 +7 (996) 223-79-29</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Литературный клуб "Книжная среда" . Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
